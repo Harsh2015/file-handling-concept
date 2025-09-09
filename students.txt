@@ -1,0 +1,3 @@
+harsh, 31, mumbai
+smith, 30, pune
+rahul, 44, sawantwadi

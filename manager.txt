@@ -1,0 +1,6 @@
+call mom
+buy bread
+buy veggis
+buy jam
+buy clothes
+write docs
